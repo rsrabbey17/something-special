@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#1a0b2e">
+  <title>something special for you! 🎂✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background fireworks canvas -->
+  <canvas id="fireworksCanvas"></canvas>
+
+  <!-- Background music -->
+  <audio id="bgMusic" src="birthday.mp3.mp3" loop preload="auto" autoplay playsinline></audio>
+
+  <!-- ===== TAP TO START OVERLAY ===== -->
+  <div id="tapOverlay" class="tap-overlay">
+    <div class="tap-content">
+      <div class="tap-emoji">🎵</div>
+      <p class="tap-title">Tap anywhere to start!</p>
+      <p class="tap-sub">(music will play automatically 🎶)</p>
+    </div>
+  </div>
+
+  <!-- Floating emoji decorations -->
+  <div class="floating-emoji emoji-1">🎈</div>
+  <div class="floating-emoji emoji-2">🎉</div>
+  <div class="floating-emoji emoji-3">🌸</div>
+  <div class="floating-emoji emoji-4">✨</div>
+  <div class="floating-emoji emoji-5">🎀</div>
+
+  <!-- Music control button -->
+  <button id="musicToggle" class="music-toggle" title="Toggle music" aria-label="Toggle music">
+    <span id="musicIcon">🎵</span>
+  </button>
+
+  <!-- Main Content -->
+  <main class="birthday-wrapper">
+
+    <div class="cake-bounce" id="cakeBounce">
+      <span class="cake">🎂</span>
+    </div>
+
+    <div class="card">
+
+      <h1 class="headline">
+        <span class="line">Happy Birthday,</span>
+        <span class="name-highlight">Sweet Sister ZaRa!</span>
+      </h1>
+
+      <p class="tagline">
+        <span class="emoji-big">🥳</span>
+        Officially older, wiser... and still the cutest!
+        <span class="emoji-big">😎</span>
+      </p>
+
+      <div class="funny-box">
+        <p class="funny-line">We heard you're turning a year older...</p>
+        <p class="funny-line">But don't worry, we won't tell anyone! 🤫</p>
+        <p class="funny-line">(Except the whole internet... just kidding! 😜)</p>
+      </div>
+
+      <div class="prayer-box">
+        <p class="prayer-text">
+          🤲 <strong>Our prayer for you:</strong> May Allah bless you with endless happiness,
+          good health, and a heart full of peace. May all your halal dreams come true. Ameen. 🤲
+        </p>
+        <p class="prayer-text">
+          ✨ <strong>Our wish:</strong> May your day be as sweet as cake, as bright as candles,
+          and as joyful as a room full of laughter. You deserve the world! ✨
+        </p>
+      </div>
+
+      <div class="from-section">
+        <p class="from-label">With love and duas,</p>
+        <p class="from-names">Your <span class="apu">Apu</span> &amp; <span class="vaiya">Vaiya</span> ❤️</p>
+      </div>
+
+      <button id="laughBtn" class="laugh-btn">Click me for a surprise! 🎁</button>
+
+      <div id="surpriseMessage" class="surprise-message">
+        <p>You are the best cousin sister in the world! 🌟</p>
+        <p>Now go eat some cake 🍰 & chocolates 🍫 — you've earned it!</p>
+        <p class="tiny">We love you! 💖</p>
+      </div>
+
+    </div>
+
+    <p class="footer-note">Made with ❤️, dua 🤲🏻</p>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
